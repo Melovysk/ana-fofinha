@@ -1,0 +1,9 @@
+site_name: Ana Fofinha
+site_description: Buquê em Pixel Art com cartão interativo
+site_url: https://melovysk.github.io/ana-fofinha/
+repo_url: https://github.com/Melovysk/ana-fofinha
+docs_dir: docs
+site_dir: site
+use_directory_urls: false
+hooks:
+  - hooks/sync_site.py
